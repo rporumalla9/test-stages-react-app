@@ -1,0 +1,21 @@
+/* SIDEBAR */
+.sidebar-wrapper {
+  background-color: #EAF1F9;
+  border-right: 1px solid #D3DCE3;
+  padding-top: 1rem;
+}
+
+/* MIDDLE CONTENT AREA */
+.middle-panel {
+  background-color: #FAFAFA;
+  padding: 2rem;
+  overflow-y: auto;
+}
+
+/* AI ASSISTANT PANEL */
+.ai-panel {
+  background-color: #FFFFFF;
+  border-left: 1px solid #D3DCE3;
+  padding: 1rem;
+  overflow-y: auto;
+}
